@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BuzzUp Chat</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>BuzzUp Chat</h1>
+      <p class="subtitle">Posten, antworten, liken/disliken und private Nachrichten senden.</p>
+
+      <section class="card profile">
+        <label for="username">Dein Username</label>
+        <div class="row">
+          <input id="username" placeholder="z. B. Alex" />
+          <button id="saveUser">Speichern</button>
+        </div>
+        <small id="activeUser"></small>
+      </section>
+
+      <section class="card tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" data-tab="feed">Feed</button>
+          <button class="tab-btn" data-tab="dm">Direct Messages</button>
+        </div>
+
+        <div id="feed" class="tab active">
+          <h2>Neuer Post</h2>
+          <textarea id="postContent" placeholder="Was möchtest du schreiben?"></textarea>
+          <button id="createPost">Post erstellen</button>
+
+          <h2>Feed</h2>
+          <div id="feedList" class="list"></div>
+        </div>
+
+        <div id="dm" class="tab">
+          <h2>Private Nachricht</h2>
+          <input id="dmPeer" placeholder="Empfänger Username" />
+          <textarea id="dmContent" placeholder="Deine private Nachricht"></textarea>
+          <button id="sendDm">Senden</button>
+
+          <h2>Chatverlauf</h2>
+          <div id="dmList" class="list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

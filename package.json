@@ -1,0 +1,17 @@
+{
+  "name": "buzzup-netlify-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step needed for static site'",
+    "lint": "echo 'No lint configured'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.53.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.37.2"
+  }
+}
